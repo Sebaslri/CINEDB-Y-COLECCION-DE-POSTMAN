@@ -1,0 +1,440 @@
+{
+  "info": {
+    "_postman_id": "cf18cfb9-8a49-4d9d-8e16-4969811feebb",
+    "name": "CINE",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44760133"
+  },
+  "item": [
+    {
+      "name": "Películas (CRUD)",
+      "item": [
+        {
+          "name": "Listar",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/Pelicula?records=10&sort=Id&order=asc&numPage=1",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "Pelicula"
+              ],
+              "query": [
+                {
+                  "key": "records",
+                  "value": "10"
+                },
+                {
+                  "key": "sort",
+                  "value": "Id"
+                },
+                {
+                  "key": "order",
+                  "value": "asc"
+                },
+                {
+                  "key": "numPage",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/Pelicula/1",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "Pelicula",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \r\n    \"nombre\": \"Batman\", \r\n    \"duracion\": 150 \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}api/Pelicula/Register",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "Pelicula",
+                "Register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Editar",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \r\n    \"nombre\": \"Batman: The Dark Knight\", \r\n    \"duracion\": 152 \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}api/Pelicula/Edit/12",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "Pelicula",
+                "Edit",
+                "12"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:7063/api/Pelicula/Remove/12",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7063",
+              "path": [
+                "api",
+                "Pelicula",
+                "Remove",
+                "12"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Salas (CRUD)",
+      "item": [
+        {
+          "name": "Listar",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/SalaCine?records=10&sort=Id&order=asc&numPage=1",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "SalaCine"
+              ],
+              "query": [
+                {
+                  "key": "records",
+                  "value": "10"
+                },
+                {
+                  "key": "sort",
+                  "value": "Id"
+                },
+                {
+                  "key": "order",
+                  "value": "asc"
+                },
+                {
+                  "key": "numPage",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/SalaCine/1",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "SalaCine",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Sala 4DX Plus\",\r\n  \"estado\": \"Activa\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}api/SalaCine/Register",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "SalaCine",
+                "Register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Editar",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Sala IMAX VIP\",\r\n  \"estado\": \"Mantenimiento\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}api/SalaCine/Edit/12",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "SalaCine",
+                "Edit",
+                "12"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/SalaCine/Remove/12",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "SalaCine",
+                "Remove",
+                "12"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Procesos de Negocio (Requerimientos PDF)",
+      "item": [
+        {
+          "name": "Buscar por Nombre",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/Pelicula?numFilter=1&textFilter=Batman",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "Pelicula"
+              ],
+              "query": [
+                {
+                  "key": "numFilter",
+                  "value": "1"
+                },
+                {
+                  "key": "textFilter",
+                  "value": "Batman"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Peliculas por Fecha",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/Pelicula/ListPeliculasByFechaPublicacion/2026-03-19",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "Pelicula",
+                "ListPeliculasByFechaPublicacion",
+                "2026-03-19"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Estado de Sala",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/Pelicula/GetSalaStatusByNombre/Sala IMAX",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "Pelicula",
+                "GetSalaStatusByNombre",
+                "Sala IMAX"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Indicadores Dashboard",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/SalaCine/Indicators",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "SalaCine",
+                "Indicators"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Asignaciones",
+      "item": [
+        {
+          "name": "Obtener Películas por Sala",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}api/PeliculaSala/ObtenerAsignaciones/5",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "PeliculaSala",
+                "ObtenerAsignaciones",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Asignar Películas a Sala",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"idSala\": 5,\r\n  \"idsPeliculas\": [1, 3, 5],\r\n  \"fechaInicio\": \"2023-11-01\",\r\n  \"fechaFin\": \"2023-12-01\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}api/PeliculaSala/Asignar",
+              "host": [
+                "{{baseUrl}}api"
+              ],
+              "path": [
+                "PeliculaSala",
+                "Asignar"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}
